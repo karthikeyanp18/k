@@ -1,0 +1,70 @@
+<html> 
+<head> 
+<title>Grid Learning</title> 
+<link rel="icon" href="https://encrypted 
+tbn0.gstatic.com/images?q=tbn:ANd9GcS58RH9KyaGRduV e TOgNwets5VfxkcW2e0N5A&s"> 
+<style>
+*{ 
+margin: 0%; 
+} 
+.grid-container{ 
+display: grid; 
+align-items: center; 
+text-align: center; 
+grid-template-columns: 
+repeat(2,1fr); grid-template-rows: repeat(2,1fr); 
+border: 3px solid; 
+padding: 20px; 
+gap: 10px; 
+border-color: blue; 
+box-shadow: 0 10px 20px 
+rgba(0,0,0,0.3); margin: 20px; font-size: 24px; 
+font-weight: bold; 
+cursor: pointer; 
+} 
+.grid-container div{ 
+animation: float 3s ease-in-out
+infinite; } 
+.cse{ 
+border: 2px, solid,gray; 
+padding: 10px; 
+background-color: rgb(245, 167, 177); box-shadow: 0 10px 20px rgb(255, 252, 99); padding: 20px; 
+} 
+.it{ 
+border: 2px, solid,rgb(155, 238, 
+254); padding: 10px; 
+background-color: rgb(150, 147, 254); box-shadow: 0 10px 20px 
+greenyellow; padding: 20px; 
+} 
+.ece{ 
+border: 2px, solid,rgb(231, 238, 31); padding: 10px; 
+background-color: rgb(238, 40, 232); box-shadow: 0 10px 20px rgb(137, 248, 233); padding: 20px; 
+} 
+.eee{ 
+border: 2px, solid,rgb(240, 243,
+185); padding: 10px; 
+background-color: rgb(37, 233, 53); box-shadow: 0 10px 20px 
+yellowgreen; padding: 20px; 
+} 
+@keyframes float{ 
+0%{ 
+transform: translateY(0px); 
+} 
+50%{ 
+transform: translateY(-10px); 
+} 
+100%{ 
+transform: translateY(0px); 
+} 
+} 
+</style> 
+</head> 
+<body> 
+<div class="grid-container"> 
+<div class="cse">CSE</div> 
+<div class="it">IT</div> 
+<div class="ece">ECE</div> 
+<div class="eee">EEE</div>
+</div> 
+</body> 
+</html> 
