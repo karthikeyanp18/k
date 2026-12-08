@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fetch 5 Users</title>
+<link rel="icon" type="image/png"
+href="https://img.freepik.com/free-vector/gradient-t-logo
+template_23-2149372726.jpg?semt=ais_hybrid&w=740&q=80"
+>
+
+<style>
+body{
+font-family: Arial;
+text-align: center;
+margin-top: 30px;
+}
+button{
+padding: 10px 20px;
+background-color: blue;
+color: white;
+border: none;
+cursor: pointer;
+}
+.user{
+background: lightgreen;
+margin: 10px auto;
+padding: 10px;
+width: 300px;
+border-radius: 10px;
+}
+</style>
+</head>
+<body>
+<h2>Fetch 5 Users Data</h2>
+
+<button onclick="getUsers()">Get
+Users</button> <div id="output"></div>
+<script>
+async function getUsers() {
+try {
+let response = await
+
+fetch("https://jsonplaceholder.typicode.com/users")
+
+; let data = await response.json();
+let output = document.getElementById("output");
+output.innerHTML = "";
+for (let i = 0; i < 5; i++) {
+output.innerHTML += `
+<div class="user">
+<b>Name:</b> ${data[i].name} <br>
+<b>Email:</b> ${data[i].email} <br>
+<b>City:</b> ${data[i].address.city}
+</div>
+`;
+}
+} catch (error) {
+document.getElementById("output").innerHTML = "Error
+
+fetching users!";
+
+}
+}
+</script>
+
+</body>
+</html>
